@@ -24,6 +24,7 @@ Sou **desenvolvedor Full Stack com foco em backend Java**, atuando como freelanc
 - 🧩 Especializado em **APIs REST**, sistemas web e arquitetura backend
 - 🤖 Integro **IA** em produtos reais (processamento de PDFs, planos de estudo, automações)
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas** (conclusão prevista em 2027)
+- 🛠️ Também atuo com **suporte a sistemas de gestão (ERP)** e **diagnóstico e manutenção de hardware** (celulares e computadores)
 
 <div align="center">
 
@@ -89,6 +90,7 @@ Sou **desenvolvedor Full Stack com foco em backend Java**, atuando como freelanc
 | 📚 **PDFiel** 🛠️ *em desenvolvimento* | Gera plano de estudos personalizado a partir de um edital, com IA | TypeScript · React · IA |
 | 📄 **ResumePDF** 🛠️ *em desenvolvimento* | Processamento e resumo de PDFs com IA | TypeScript · IA |
 | 🚚 **Sistema de Gestão de Entregas** | API REST para motoristas, veículos e entregas (logística) | Node.js · Express · PostgreSQL |
+| 📄 **Tradutor de Documentos PDF** 🛠️ *em desenvolvimento* | Traduz PDFs entre português e inglês mantendo o layout — tabelas e figuras no lugar — rodando localmente, sem enviar o arquivo para serviços externos | Java · Python |
 
 ---
 
